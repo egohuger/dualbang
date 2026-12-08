@@ -1,0 +1,13 @@
+services:
+  dual-ai-debate:
+    build: .
+    container_name: dual-ai-debate
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_PATH=/app/data/debates.db
+    volumes:
+      - ./data:/app/data
