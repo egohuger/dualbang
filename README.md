@@ -57,3 +57,7 @@ location /api/debates {
     proxy_read_timeout 300s;
 }
 ```
+
+## 许可证
+
+[MIT](LICENSE)
